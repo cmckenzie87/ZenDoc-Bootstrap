@@ -1,0 +1,38 @@
+[project]
+site_name = "Technical Design Reference"
+site_description = "An example technical design wiki built with Zensical"
+nav = [
+  { "Home" = "index.md" },
+  { "arc42 sections" = [
+    { "1. Introduction and Goals" = "architecture/introduction.md" },
+    { "2. Architecture Constraints" = "architecture/constraints.md" },
+    { "3. Context and Scope" = "architecture/context.md" },
+    { "4. Solution Strategy" = "architecture/solution-strategy.md" },
+    { "5. Building Block View" = "architecture/building-blocks.md" },
+    { "6. Runtime View" = "architecture/runtime.md" },
+    { "7. Deployment View" = "architecture/deployment.md" },
+    { "8. Crosscutting Concepts" = "architecture/crosscutting.md" },
+    { "9. Architectural Decisions" = "architecture/decisions.md" },
+    { "10. Quality Requirements" = "architecture/quality.md" },
+    { "11. Risks and Technical Debt" = "architecture/risks.md" },
+    { "12. Glossary" = "architecture/glossary.md" },
+  ] },
+  { "Sample guides" = [
+    { "Getting started (sample)" = "sample-guides/getting-started.md" },
+    { "Troubleshooting (sample)" = "sample-guides/troubleshooting.md" },
+  ] },
+  { "Sample reference" = [
+    { "API overview (sample)" = "sample-reference/api.md" },
+    { "Operations (sample)" = "sample-reference/operations.md" },
+  ] },
+]
+
+[project.theme]
+features = ["search.highlight"]
+
+[project.markdown_extensions]
+admonition = {}
+tables = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]

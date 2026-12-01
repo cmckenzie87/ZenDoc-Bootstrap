@@ -1,0 +1,6 @@
+.venv/
+.cache/
+site/
+exports/
+node_modules/
+__pycache__/

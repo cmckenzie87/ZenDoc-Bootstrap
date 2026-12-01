@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Local Mermaid renderer for documentation exports",
+  "dependencies": {
+    "mermaid": "12.4.1"
+  }
+}
