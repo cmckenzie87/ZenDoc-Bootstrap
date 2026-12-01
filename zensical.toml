@@ -14,7 +14,7 @@ nav = [
     { "8. Crosscutting Concepts" = "architecture/crosscutting.md" },
     { "9. Architectural Decisions" = "architecture/decisions.md" },
     { "10. Quality Requirements" = "architecture/quality.md" },
-    { "11. Risks & Technical Debt" = "architecture/risks.md" },
+    { "11. Risks and Technical Debt" = "architecture/risks.md" },
     { "12. Glossary" = "architecture/glossary.md" },
   ] },
   { "Sample guides" = [
